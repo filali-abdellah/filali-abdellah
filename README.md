@@ -53,7 +53,7 @@
 - Arabic (native)
 - French
 - English
-- Spanish (B1)
+- Spanish
 
 ---
 
