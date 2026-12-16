@@ -245,6 +245,13 @@
   .live-chip i{width:8px;height:8px;border-radius:50%;background:#34d399;animation:pulse 2s infinite}
   .proj .proj-link{margin-top:4px}
   .proj-note{color:var(--muted2)!important;font-size:13.5px!important;line-height:1.6;margin:14px 0 0!important;flex:none!important}
+  .proj-body>p{flex:none}
+  .proj-label{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--violet3);margin:22px 0 10px}
+  .proj-features{list-style:none;margin:0;padding:0;display:grid;gap:8px;flex:1}
+  .proj-features li{position:relative;color:#c9c9de;font-size:14.5px;line-height:1.55;padding-left:24px}
+  .proj-features li::before{content:"✓";position:absolute;left:0;top:0;color:#34d399;font-weight:800}
+  .proj-features li b{color:#fff;font-weight:700}
+  .proj .tags{margin:12px 0 22px}
 
   /* ---------- CERTS / LANG / INTERESTS ---------- */
   .certs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -856,8 +863,17 @@
         <div class="proj-body">
           <span class="proj-num">01 — FRONT-END</span>
           <h3>React Expense Tracker</h3>
-          <p>A personal finance app to track income and expenses, with application state managed centrally through Redux — predictable data flow, clean components.</p>
-          <div class="tags"><span class="tag-pill">React</span><span class="tag-pill">Redux</span><span class="tag-pill">JavaScript</span></div>
+          <p>A personal finance app to track income and expenses in MAD, with application state managed centrally through Redux — predictable data flow, clean components.</p>
+          <p class="proj-label">What it does</p>
+          <ul class="proj-features">
+            <li><b>Add, edit &amp; delete</b> income and expense transactions</li>
+            <li>Organise spending by <b>categories</b></li>
+            <li><b>Filter &amp; search</b> transactions instantly</li>
+            <li><b>Monthly statistics</b> with visual <b>charts</b></li>
+            <li>Data saved in the browser with <b>localStorage</b> — no account needed</li>
+          </ul>
+          <p class="proj-label">Technologies used</p>
+          <div class="tags"><span class="tag-pill">React</span><span class="tag-pill">Redux</span><span class="tag-pill">JavaScript</span><span class="tag-pill">Unit tests</span></div>
           <a class="live-btn" href="https://filali-abdellah.github.io/react-expense-tracker/" target="_blank" rel="noopener" aria-label="View the live React Expense Tracker site (opens in a new tab)">View Live ↗</a>
           <a class="proj-link" href="https://github.com/filali-abdellah/react-expense-tracker" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> View Code on GitHub →</a>
         </div>
@@ -867,7 +883,7 @@
         <div class="proj-visual"><span class="live-chip"><i></i>Live site</span>
           <div class="mock mock-store" aria-hidden="true">
             <div class="mock-dots"><i></i><i></i><i></i></div>
-            <div class="brand">STREET<em>WEAR</em></div>
+            <div class="brand">FAL<em>EGO</em></div>
             <div class="store-grid">
               <div class="store-tile"><div class="shape">◆</div><span>HOODIES</span></div>
               <div class="store-tile"><div class="shape">●</div><span>TEES</span></div>
@@ -877,10 +893,19 @@
         </div>
         <div class="proj-body">
           <span class="proj-num">02 — E-COMMERCE UI</span>
-          <h3>Streetwear Store</h3>
-          <p>A streetwear storefront built with React and Bootstrap — product catalogue, responsive layout and a bold visual identity made to sell.</p>
-          <div class="tags"><span class="tag-pill">React</span><span class="tag-pill">Bootstrap</span><span class="tag-pill">CSS</span></div>
-          <a class="live-btn" href="https://filali-abdellah.github.io/streetwear-store-react/" target="_blank" rel="noopener" aria-label="View the live Streetwear Store site (opens in a new tab)">View Live ↗</a>
+          <h3>FALEGO — Streetwear Store</h3>
+          <p>A complete streetwear e-commerce storefront with a bold editorial identity, responsive layout and a shopping flow made to sell.</p>
+          <p class="proj-label">What it does</p>
+          <ul class="proj-features">
+            <li>Browse a full <b>product catalogue</b> of essentials</li>
+            <li><b>Filter &amp; search</b> products by category and name</li>
+            <li><b>Persistent cart</b> — items stay saved between visits</li>
+            <li><b>Quick view</b> to preview a product without leaving the page</li>
+            <li><b>Demo checkout</b> flow, from cart to order confirmation</li>
+          </ul>
+          <p class="proj-label">Technologies used</p>
+          <div class="tags"><span class="tag-pill">React</span><span class="tag-pill">Bootstrap</span><span class="tag-pill">JavaScript</span></div>
+          <a class="live-btn" href="https://filali-abdellah.github.io/streetwear-store-react/" target="_blank" rel="noopener" aria-label="View the live FALEGO streetwear store site (opens in a new tab)">View Live ↗</a>
           <a class="proj-link" href="https://github.com/filali-abdellah/streetwear-store-react" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> View Code on GitHub →</a>
         </div>
       </article>
@@ -898,8 +923,17 @@
         <div class="proj-body">
           <span class="proj-num">03 — BACK-END API</span>
           <h3>Laravel Task Manager API</h3>
-          <p>A REST API for task management built with Laravel and MySQL — structured endpoints, database design and clean server-side logic.</p>
-          <div class="tags"><span class="tag-pill">Laravel</span><span class="tag-pill">PHP</span><span class="tag-pill">MySQL</span></div>
+          <p>A back-end REST API for task management — structured endpoints, database design and clean server-side logic, ready to power any front-end.</p>
+          <p class="proj-label">What it does</p>
+          <ul class="proj-features">
+            <li><b>Full CRUD</b> — create, read, update &amp; delete tasks</li>
+            <li><b>Request validation</b> with clear error responses</li>
+            <li><b>Filters</b> to query tasks by status and more</li>
+            <li><b>Pagination</b> for large task lists</li>
+            <li>Covered by automated <b>feature tests</b></li>
+          </ul>
+          <p class="proj-label">Technologies used</p>
+          <div class="tags"><span class="tag-pill">Laravel</span><span class="tag-pill">PHP</span><span class="tag-pill">MySQL</span><span class="tag-pill">REST API</span></div>
           <a class="live-btn" href="https://github.com/filali-abdellah/laravel-task-manager-api" target="_blank" rel="noopener" aria-label="View the Laravel Task Manager API code on GitHub (opens in a new tab)">View Code ↗</a>
           <p class="proj-note">PHP/Laravel backend — runs on a PHP server, code on GitHub.</p>
         </div>
