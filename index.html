@@ -175,6 +175,17 @@
   @keyframes barFill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
   .skills-foot{text-align:center;color:var(--muted2);font-size:14px;margin:48px auto 0;max-width:560px;line-height:1.7}
 
+
+  /* ---------- SOFT SKILLS ---------- */
+  .soft-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1060px;margin:44px auto 0}
+  .soft-card{background:var(--panel);border:1px solid var(--line2);border-radius:var(--radius);padding:24px;transition:transform .35s,border-color .35s}
+  .soft-card:hover{transform:translateY(-4px);border-color:var(--violet3)}
+  .soft-card h3{margin:0 0 10px;font-size:18px}
+  .soft-card p{margin:0;color:var(--muted);line-height:1.65;font-size:14.5px}
+  .soft-head{text-align:center;margin-top:64px}
+  @media(max-width:900px){.soft-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:600px){.soft-grid{grid-template-columns:1fr}}
+
   /* ---------- PROJECTS ---------- */
   .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
   .proj{background:var(--panel);border:1px solid var(--line2);border-radius:var(--radius);overflow:hidden;
@@ -757,6 +768,15 @@
       </div>
     </div>
     <p class="skills-foot rv">Plus <b style="color:#cdbffa">Agile / Scrum</b> — team workflow, sprints and version control on every project.</p>
+<div class="soft-head rv"><p class="kicker">Soft Skills</p><h2>How I Work</h2></div>
+    <div class="soft-grid">
+      <div class="soft-card rv rv-d0"><h3>Adaptability</h3><p>Studied in Spain after the Selectividad, then reoriented into web development at OFPPT.</p></div>
+      <div class="soft-card rv rv-d1"><h3>Communication</h3><p>Works in Arabic, French, English and Spanish — with clients, teachers and teammates.</p></div>
+      <div class="soft-card rv rv-d2"><h3>Teamwork</h3><p>Trained in Agile / Scrum team workflow, sprints and Git collaboration on every project.</p></div>
+      <div class="soft-card rv rv-d0"><h3>Autonomy</h3><p>Builds and deploys complete projects end to end, from database to live GitHub Pages sites.</p></div>
+      <div class="soft-card rv rv-d1"><h3>Problem-solving</h3><p>Debugs real code and ships working features — expense tracker, e-commerce store, Laravel API.</p></div>
+      <div class="soft-card rv rv-d2"><h3>Continuous learning</h3><p>Certified by University of Michigan (Python) and Google (Foundations of Cybersecurity) on Coursera.</p></div>
+    </div>
   </div>
 </section>
 
