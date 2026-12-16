@@ -2,13 +2,24 @@
 
 **Full Stack Web Developer | React • Laravel • JavaScript**
 
+🌐 **Portfolio:** [filali-abdellah.github.io/filali-abdellah](https://filali-abdellah.github.io/filali-abdellah/)
+
 ---
 
 ## About
 
-- 🎓 2nd-year student at **OFPPT** — Développement Digital, option Web Full Stack (Technicien Spécialisé), Morocco
-- 💼 Freelance developer on **Fiverr** as [filaliabdel1](https://www.fiverr.com/filaliabdel1), building e-commerce websites and creating gaming tutorial videos
-- 🛒 I build e-commerce stores and web apps, from animated front-ends to back-ends with carts, admin panels and payments
+- 🎓 Final-year student at **OFPPT** — Développement Digital, option Web Full Stack (Technicien Spécialisé), Morocco
+- 🔭 Open to a **final-year internship / junior full stack role** — Rabat, Fès, Casablanca, Tanger
+- 💼 Freelance developer on **Fiverr** as [filaliabdel1](https://www.fiverr.com/filaliabdel1)
+- 🛒 I build e-commerce stores and web apps, from animated front-ends to back-ends with carts and admin panels
+
+---
+
+## Certifications
+
+- 🎓 **Programming for Everybody (Getting Started with Python)** — University of Michigan via Coursera, Nov. 2025 · [Verify](https://coursera.org/verify/W4CI9YWAX2P8)
+- 🛡️ **Foundations of Cybersecurity** — Google via Coursera, Dec. 2026 · [Verify](https://coursera.org/verify/IBAYTR3QNO9J)
+- 🤖 **AI Fundamentals** — Google via Coursera, Dec. 2026 · [Verify](https://coursera.org/verify/49B10OHSBCBT)
 
 ---
 
@@ -42,15 +53,15 @@
 
 ## Featured projects
 
-- **Animated streetwear e-commerce store** — full store with backend, cart, admin panel and payments.
-- **Cybersecurity flashcards study app** — flashcards app for studying cybersecurity topics.
-- **Valorant Jett YouTube tutorial** — gaming tutorial video with animated map demos.
+- 🛍️ **FALEGO streetwear store** — React e-commerce storefront with cart and checkout demo · [Live](https://filali-abdellah.github.io/streetwear-store-react/) · [Code](https://github.com/filali-abdellah/streetwear-store-react)
+- 💸 **Cash Management expense tracker** — React + Redux dashboard with real-data charts · [Live](https://filali-abdellah.github.io/react-expense-tracker/) · [Code](https://github.com/filali-abdellah/react-expense-tracker)
+- ⚙️ **Laravel Task Manager API** — REST API with CRUD, validation, filters and pagination · [Code](https://github.com/filali-abdellah/laravel-task-manager-api)
 
 ---
 
 ## Languages
 
-- Arabic (native)
+- Arabic
 - French
 - English
 - Spanish
@@ -59,6 +70,7 @@
 
 ## Find me
 
-- 💼 Fiverr: [filaliabdel1](https://www.fiverr.com/filaliabdel1)
+- 🌐 Portfolio: [filali-abdellah.github.io/filali-abdellah](https://filali-abdellah.github.io/filali-abdellah/)
 - 💼 LinkedIn: [abdellah-filali](https://www.linkedin.com/in/abdellah-filali-04b5a1378/)
+- 💼 Fiverr: [filaliabdel1](https://www.fiverr.com/filaliabdel1)
 - 📧 Email: [filaliabdel04@gmail.com](mailto:filaliabdel04@gmail.com)
