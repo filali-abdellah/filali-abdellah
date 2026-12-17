@@ -48,14 +48,23 @@
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+Also: Agile/Scrum · **Cloud Native (Docker) basics**
 
 ---
 
 ## Featured projects
 
-- 🛍️ **FALEGO streetwear store** — React e-commerce storefront with cart and checkout demo · [Live](https://filali-abdellah.github.io/streetwear-store-react/) · [Code](https://github.com/filali-abdellah/streetwear-store-react)
-- 💸 **Cash Management expense tracker** — React + Redux dashboard with real-data charts · [Live](https://filali-abdellah.github.io/react-expense-tracker/) · [Code](https://github.com/filali-abdellah/react-expense-tracker)
-- ⚙️ **Laravel Task Manager API** — REST API with CRUD, validation, filters and pagination · [Code](https://github.com/filali-abdellah/laravel-task-manager-api)
+- 💸 **Cash Management expense tracker** — [Live](https://filali-abdellah.github.io/react-expense-tracker/) · [Code](https://github.com/filali-abdellah/react-expense-tracker)
+  - Functionalities: add/edit/delete transactions, categories, filters, search, monthly statistics, charts, localStorage persistence
+  - Technologies: React, Redux, JavaScript, unit tests
+- 🛍️ **FALEGO streetwear store** — [Live](https://filali-abdellah.github.io/streetwear-store-react/) · [Code](https://github.com/filali-abdellah/streetwear-store-react)
+  - Functionalities: catalogue, filters, search, persistent cart, quick view, demo checkout
+  - Technologies: React, Bootstrap, JavaScript
+- ⚙️ **Laravel Task Manager API** — [Code](https://github.com/filali-abdellah/laravel-task-manager-api)
+  - Functionalities: full CRUD, validation, filters, pagination, feature tests
+  - Technologies: Laravel, PHP, MySQL, REST API
 
 ---
 
