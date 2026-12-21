@@ -3,6 +3,7 @@
 **Full Stack Web Developer | React • Laravel • JavaScript**
 
 🌐 **Portfolio:** [filali-abdellah.github.io/filali-abdellah](https://filali-abdellah.github.io/filali-abdellah/)
+- 🚀 **NatsuTweaks** — my shipped Windows PC optimizer for gamers (Tauri 2 + Rust, automated releases via GitHub Actions) → https://filali-abdellah.github.io/natsutweaks-website/
 
 ---
 
