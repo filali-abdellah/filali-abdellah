@@ -21,6 +21,7 @@
 - 🎓 **Programming for Everybody (Getting Started with Python)** — University of Michigan via Coursera, Nov. 2025 · [Verify](https://coursera.org/verify/W4CI9YWAX2P8)
 - 🛡️ **Foundations of Cybersecurity** — Google via Coursera, Dec. 2026 · [Verify](https://coursera.org/verify/IBAYTR3QNO9J)
 - 🤖 **AI Fundamentals** — Google via Coursera, Dec. 2026 · [Verify](https://coursera.org/verify/49B10OHSBCBT)
+- ☁️ **Introduction to Cloud Computing** — IBM via Coursera, Dec. 2026 · [Verify](https://coursera.org/verify/VSHIV4LTNPR2)
 
 ---
 
