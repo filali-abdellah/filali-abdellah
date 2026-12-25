@@ -22,6 +22,7 @@
 - 🛡️ **Foundations of Cybersecurity** — Google via Coursera, Dec. 2026 · [Verify](https://coursera.org/verify/IBAYTR3QNO9J)
 - 🤖 **AI Fundamentals** — Google via Coursera, Dec. 2026 · [Verify](https://coursera.org/verify/49B10OHSBCBT)
 - ☁️ **Introduction to Cloud Computing** — IBM via Coursera, Dec. 2026 · [Verify](https://coursera.org/verify/VSHIV4LTNPR2)
+- ✨ **Prompt Engineering for Generative AI: Build Better AI Prompts** — IBM via Coursera, Dec. 2026 · [Verify](https://coursera.org/verify/YPCBOPYOAAGH)
 
 ---
 
